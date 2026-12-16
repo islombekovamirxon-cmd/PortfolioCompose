@@ -1,5 +1,4 @@
-
-package com.example.portfolio
+package com.example.portfoliocompose_a
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
